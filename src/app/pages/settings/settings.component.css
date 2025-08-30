@@ -1,0 +1,37 @@
+/* Minimal custom CSS for hover and dark mode */
+
+/* Hover glow */
+.setting-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  border: 1px solid #5c7cfa;
+  transition: all 0.3s ease;
+}
+
+/* Dark mode */
+body.dark-theme .settings-container {
+  background-color: #2a2a2a;
+  color: #fff;
+}
+
+body.dark-theme .setting-card {
+  background-color: #3a3a3a;
+  color: #fff;
+  border-color: #748ffc;
+}
+
+/* Dropdown dark mode */
+body.dark-theme .language-dropdown-panel {
+  background-color: #2c2c2c !important;
+  color: #ffffff !important;
+}
+
+body.dark-theme .language-dropdown-panel .mat-option:hover {
+  background-color: #748ffc !important;
+}
+
+/* Smooth toggle animation */
+.mat-slide-toggle-thumb,
+.mat-slide-toggle-bar {
+  transition: 0.3s ease !important;
+}

@@ -1,0 +1,148 @@
+<!-- Seacrch Bar for Filtering Data by Name and Email -->
+
+<div class="row mt-3">
+  <!-- Search -->
+  <div class="col-md-4 mb-2">
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Search by name or email..."
+      [(ngModel)]="searchTerm"
+    />
+  </div>
+
+  <!-- Filter by Age -->
+  <div class="col-md-4 mb-2">
+    <select class="form-select" [(ngModel)]="ageFilter">
+      <option value="">Filter by Age</option>
+      <option value="20-29">20-29</option>
+      <option value="30-39">30-39</option>
+      <option value="40-49">40-49</option>
+    </select>
+  </div>
+
+  <!-- Filter by Profession -->
+  <div class="col-md-4 mb-2">
+    <select class="form-select" [(ngModel)]="professionFilter">
+      <option value="">Filter by Profession</option>
+      <option value="Developer">Developer</option>
+      <option value="Designer">Designer</option>
+      <option value="Manager">Manager</option>
+    </select>
+  </div>
+</div>
+
+<!-- Employee-list Table that shows employee array and their data -->
+
+<div *ngIf="loading" class="text-center mt-4">
+  <div class="spinner-border text-primary" role="status">
+    <span class="visually-hidden">Loading...</span>
+  </div>
+</div>
+
+<div *ngIf="!loading && errorMessage" class="alert alert-danger mt-4">
+  {{ errorMessage }}
+</div>
+
+
+<div *ngIf="!loading && !errorMessage && filteredEmployees.length === 0" class="alert alert-info mt-4">
+  No employees found.
+</div>
+
+
+<div class="d-flex justify-content-end mt-2">
+  <button class="btn btn-primary" (click)="addEmployee()">+ Add Employee</button>
+</div>
+
+
+
+<!-- table -->
+
+<table *ngIf="!loading && !errorMessage && filteredEmployees.length > 0" class="table table-striped mt-4">
+  <thead class="table-dark">
+    <tr>
+      <th>ID</th>
+      <th>First Name</th>
+      <th>Last Name</th>
+      <th>Email</th>
+      <th (click)="sortData('age')" style="cursor: pointer">
+        Age
+        <span *ngIf="sortColumn === 'age'">{{
+          sortDirection === "asc" ? "▲" : "▼"
+        }}</span>
+      </th>
+      <th (click)="sortData('contactNumber')" style="cursor: pointer">
+        Contact
+        <span *ngIf="sortColumn === 'contactNumber'">{{
+          sortDirection === "asc" ? "▲" : "▼"
+        }}</span>
+      </th>
+      <th>Profession</th>
+      <th>Actions</th>
+      <!-- New column for buttons -->
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let emp of paginatedEmployees">
+      <td>{{ emp.id }}</td>
+      <td>{{ emp.firstName }}</td>
+      <td>{{ emp.lastName }}</td>
+      <td>{{ emp.email }}</td>
+      <td>{{ emp.age }}</td>
+      <td>{{ emp.contactNumber }}</td>
+      <td>{{ emp.profession }}</td>
+      <td>
+        <button
+          class="btn btn-outline-primary btn-sm me-2"
+          title="Edit Employee"
+          (click)="editEmployee(emp)"
+        >
+          &#x270F;&#xFE0F;
+        </button>
+        <button
+          class="btn btn-outline-danger btn-sm"
+          title="Delete Employee"
+          (click)="deleteEmployee(emp.id)"
+        >
+          &#x274C;
+        </button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Pagination Controls -->
+
+<nav *ngIf="totalPages() > 1">
+  <ul class="pagination justify-content-center">
+    <!-- Previous Button -->
+    <li class="page-item" [class.disabled]="currentPage === 1">
+      <button class="page-link" (click)="changePage(currentPage - 1)">
+        Previous
+      </button>
+    </li>
+
+    <!-- Page Numbers -->
+    <li
+      class="page-item"
+      *ngFor="let page of [].constructor(totalPages()); let i = index"
+      [class.active]="currentPage === i + 1"
+    >
+      <button class="page-link" (click)="changePage(i + 1)">{{ i + 1 }}</button>
+    </li>
+
+    <!-- Next Button -->
+    <li class="page-item" [class.disabled]="currentPage === totalPages()">
+      <button class="page-link" (click)="changePage(currentPage + 1)">
+        Next
+      </button>
+    </li>
+  </ul>
+</nav>
+
+<!-- Modal -->
+<app-employee-form
+  *ngIf="showModal"
+  [employee]="selectedEmployee"
+  (close)="closeModal($event)">
+</app-employee-form>

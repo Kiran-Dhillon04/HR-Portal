@@ -1,0 +1,25 @@
+/* src/styles/custom-theme.scss */
+
+/* Light theme (default) */
+body {
+  background-color: #ffffff;
+  color: #000000;
+  transition: all 0.3s ease;
+}
+
+/* Dark theme */
+body.dark-theme {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Angular Material components follow theme */
+.mat-toolbar, .mat-card, .mat-menu-panel {
+  background-color: inherit;
+  color: inherit;
+}
+
+/* Optional: buttons and form fields */
+.mat-form-field-infix, button.mat-button {
+  color: inherit;
+}

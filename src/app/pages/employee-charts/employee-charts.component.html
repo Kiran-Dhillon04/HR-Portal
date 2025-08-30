@@ -1,0 +1,32 @@
+<div class="chart-container" *ngIf="barChartData.labels?.length">
+  <div class="card mb-4 shadow-sm p-3">
+    <h5 class="card-title">Employees by Age Group</h5>
+    <canvas baseChart
+            [data]="barChartData"
+            [options]="barChartOptions"
+            [type]="'bar'">
+    </canvas>
+  </div>
+</div>
+
+<div class="chart-container" *ngIf="pieChartData.labels?.length">
+  <div class="card mb-4 shadow-sm p-3">
+    <h5 class="card-title">Profession Distribution</h5>
+    <canvas baseChart
+            [data]="pieChartData"
+            [options]="pieChartOptions"
+            [type]="'pie'">
+    </canvas>
+  </div>
+</div>
+
+<div class="chart-container" *ngIf="lineChartData.datasets[0]?.data?.length">
+  <div class="card mb-4 shadow-sm p-3">
+    <h5 class="card-title">Average Claimed Amount Per Month</h5>
+    <canvas baseChart
+            [data]="lineChartData"
+            [options]="lineChartOptions"
+            [type]="'line'">
+    </canvas>
+  </div>
+</div>

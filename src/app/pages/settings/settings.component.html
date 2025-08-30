@@ -1,0 +1,37 @@
+<div class="container my-5 p-4 bg-white rounded shadow settings-container">
+
+  <h2 class="text-center mb-4">{{ 'SETTINGS' | translate }}</h2>
+
+  <!-- Dark Mode -->
+  <div class="d-flex justify-content-between align-items-center p-3 mb-3 shadow rounded setting-card">
+    <div>
+      <h5 class="mb-1">{{ 'DARK_MODE' | translate }}</h5>
+      <small class="text-muted">Toggle light/dark theme</small>
+    </div>
+    <mat-slide-toggle color="primary" [(ngModel)]="darkMode" (change)="toggleTheme()"></mat-slide-toggle>
+  </div>
+
+  <!-- Notifications -->
+  <div class="d-flex justify-content-between align-items-center p-3 mb-3 shadow rounded setting-card">
+    <div>
+      <h5 class="mb-1">{{ 'NOTIFICATIONS' | translate }}</h5>
+      <small class="text-muted">Enable or disable notifications</small>
+    </div>
+    <mat-slide-toggle color="primary" [(ngModel)]="notifications" (change)="toggleNotifications()"></mat-slide-toggle>
+  </div>
+
+  <!-- Language -->
+  <div class="d-flex justify-content-between align-items-center p-3 shadow rounded setting-card">
+    <div>
+      <h5 class="mb-1">{{ 'LANGUAGE' | translate }}</h5>
+      <small class="text-muted">Select your preferred language</small>
+    </div>
+    <mat-form-field appearance="outline" class="w-auto">
+      <mat-select [(value)]="selectedLang" (selectionChange)="changeLang()" panelClass="language-dropdown-panel">
+        <mat-option value="en">English</mat-option>
+        <mat-option value="pa">Punjabi</mat-option>
+      </mat-select>
+    </mat-form-field>
+  </div>
+
+</div>

@@ -1,0 +1,103 @@
+<div class="d-flex justify-content-between align-items-center my-3">
+  <div>
+    <h3 class="mb-1">Employee Medical Details</h3>
+    <p class="mb-0">
+      Total Dependents: <strong>{{ totalDependents }}</strong>
+    </p>
+  </div>
+  <button class="btn btn-primary" (click)="openAddModal()">
+    Add Medical Details
+  </button>
+</div>
+
+<!-- Table -->
+<table class="table table-bordered table-striped">
+  <thead class="table-dark">
+    <tr>
+      <th># of Dependents</th>
+      <th>Policy Name</th>
+      <th>Claimed Amount</th>
+      <th>Policy Max Amount</th>
+      <th>Balance Left</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let emp of medicals">
+      <td>{{ emp.numberOfDependents }}</td>
+      <td>{{ emp.policyName }}</td>
+      <td>{{ emp.claimedAmount }}</td>
+      <td>{{ emp.policyMaxAmount }}</td>
+      <td>{{ emp.balanceLeft }}</td>
+      <td>
+        <button class="btn btn-outline-primary btn-sm" (click)="openEditModal(emp)">
+          Edit
+        </button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+<!-- Modal -->
+<div
+  class="modal fade"
+  tabindex="-1"
+  [ngClass]="{ 'show d-block': isModalOpen }"
+  role="dialog"
+>
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">{{ modalTitle }}</h5>
+        <button type="button" class="btn-close" (click)="closeModal()"></button>
+      </div>
+      <div class="modal-body">
+        <div *ngIf="selectedMedical">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Policy Name</label>
+              <input
+                class="form-control"
+                [(ngModel)]="selectedMedical.policyName"
+                name="policyName"
+                type="text"
+              />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Salary</label>
+              <input
+                class="form-control"
+                [(ngModel)]="selectedMedical.salary"
+                name="salary"
+                type="number"
+              />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Claimed Amount</label>
+              <input
+                class="form-control"
+                [(ngModel)]="selectedMedical.claimedAmount"
+                name="claimedAmount"
+                type="number"
+              />
+            </div>
+            <div class="mb-3">
+              <label class="form-label"># of Dependents</label>
+              <input
+                class="form-control"
+                [(ngModel)]="selectedMedical.numberOfDependents"
+                name="dependents"
+                type="number"
+              />
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" (click)="saveMedical()">Save</button>
+        <button class="btn btn-secondary" (click)="closeModal()">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>

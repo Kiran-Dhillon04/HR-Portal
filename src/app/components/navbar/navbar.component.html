@@ -1,0 +1,43 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">HR Portal</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+        <!-- 🔹 Show only if logged in -->
+        <ng-container *ngIf="authService.isAuthenticated(); else loggedOut">
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/employee-list" routerLinkActive="active">Employee List</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/employee-medical" routerLinkActive="active">Medical Details</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/employee-charts" routerLinkActive="active">Employee Charts</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/settings" routerLinkActive="active">Settings</a>
+          </li>
+          <!-- Logout button -->
+          <li class="nav-item">
+            <button class="btn btn-outline-light ms-2" (click)="onLogout()">Logout</button>
+          </li>
+        </ng-container>
+
+        <!-- 🔹 Show if NOT logged in -->
+        <ng-template #loggedOut>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/login" routerLinkActive="active">Login</a>
+          </li>
+        </ng-template>
+
+      </ul>
+    </div>
+  </div>
+</nav>

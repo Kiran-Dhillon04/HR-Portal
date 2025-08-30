@@ -1,0 +1,40 @@
+/* Chart container */
+.chart-container {
+  width: 80%;        /* container takes 80% of screen width */
+  max-width: 800px;  /* doesn't get too wide on big screens */
+  margin: 40px auto; /* centers it horizontally */
+}
+
+/* Card styling */
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Card title */
+.card-title {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Chart canvas inside card */
+.card canvas {
+  width: 100% !important; /* fills the card width */
+  height: 300px;           /* fixed height, easy to manage */
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .chart-container {
+    width: 95%;   /* nearly full width on small screens */
+    margin: 20px auto;
+  }
+
+  .card canvas {
+    height: 200px;  /* smaller chart height for mobile */
+  }
+}

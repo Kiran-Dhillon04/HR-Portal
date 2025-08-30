@@ -1,0 +1,576 @@
+{
+  "employee": [
+    {
+      "id": "1001",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com",
+      "age": 28,
+      "contactNumber": "1234567890",
+      "profession": "Developer"
+    },
+    {
+      "id": "1002",
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "jane.smith@example.com",
+      "age": 35,
+      "contactNumber": "0987654321",
+      "profession": "Designer"
+    },
+    {
+      "id": "1003",
+      "firstName": "Michael",
+      "lastName": "Johnson",
+      "email": "michael.johnson@example.com",
+      "age": 42,
+      "contactNumber": "1112223333",
+      "profession": "Manager"
+    },
+    {
+      "id": "1004",
+      "firstName": "Emily",
+      "lastName": "Davis",
+      "email": "emily.davis@example.com",
+      "age": 26,
+      "contactNumber": "4445556666",
+      "profession": "Developer"
+    },
+    {
+      "id": "1005",
+      "firstName": "David",
+      "lastName": "Wilson",
+      "email": "david.wilson@example.com",
+      "age": 31,
+      "contactNumber": "7778889999",
+      "profession": "Designer"
+    },
+    {
+      "id": "1006",
+      "firstName": "Sarah",
+      "lastName": "Miller",
+      "email": "sarah.miller@example.com",
+      "age": 29,
+      "contactNumber": "2223334444",
+      "profession": "Developer"
+    },
+    {
+      "id": "1007",
+      "firstName": "Daniel",
+      "lastName": "Brown",
+      "email": "daniel.brown@example.com",
+      "age": 38,
+      "contactNumber": "5556667777",
+      "profession": "Manager"
+    },
+    {
+      "id": "1008",
+      "firstName": "Laura",
+      "lastName": "Taylor",
+      "email": "laura.taylor@example.com",
+      "age": 33,
+      "contactNumber": "8889990000",
+      "profession": "Designer"
+    },
+    {
+      "id": "1009",
+      "firstName": "James",
+      "lastName": "Anderson",
+      "email": "james.anderson@example.com",
+      "age": 41,
+      "contactNumber": "1231231234",
+      "profession": "Developer"
+    },
+    {
+      "id": "1010",
+      "firstName": "Linda",
+      "lastName": "Thomas",
+      "email": "linda.thomas@example.com",
+      "age": 27,
+      "contactNumber": "4324324321",
+      "profession": "Developer",
+      "hobbies": "",
+      "additionalContact": ""
+    },
+    {
+      "id": "1011",
+      "firstName": "Robert",
+      "lastName": "Jackson",
+      "email": "robert.jackson@example.com",
+      "age": 36,
+      "contactNumber": "5555555555",
+      "profession": "Manager"
+    },
+    {
+      "id": "1012",
+      "firstName": "Patricia",
+      "lastName": "White",
+      "email": "patricia.white@example.com",
+      "age": 30,
+      "contactNumber": "6666666666",
+      "profession": "Developer"
+    },
+    {
+      "id": "1013",
+      "firstName": "Christopher",
+      "lastName": "Harris",
+      "email": "christopher.harris@example.com",
+      "age": 39,
+      "contactNumber": "7777777777",
+      "profession": "Manager"
+    },
+    {
+      "id": "1014",
+      "firstName": "Barbara",
+      "lastName": "Martin",
+      "email": "barbara.martin@example.com",
+      "age": 32,
+      "contactNumber": "8888888888",
+      "profession": "Designer"
+    },
+    {
+      "id": "1015",
+      "firstName": "Matthew",
+      "lastName": "Thompson",
+      "email": "matthew.thompson@example.com",
+      "age": 29,
+      "contactNumber": "9999999999",
+      "profession": "Developer"
+    },
+    {
+      "id": "1016",
+      "firstName": "Elizabeth",
+      "lastName": "Garcia",
+      "email": "elizabeth.garcia@example.com",
+      "age": 34,
+      "contactNumber": "1010101010",
+      "profession": "Designer"
+    },
+    {
+      "id": "1017",
+      "firstName": "Joshua",
+      "lastName": "Martinez",
+      "email": "joshua.martinez@example.com",
+      "age": 37,
+      "contactNumber": "1212121212",
+      "profession": "Manager"
+    },
+    {
+      "id": "1018",
+      "firstName": "Jennifer",
+      "lastName": "Robinson",
+      "email": "jennifer.robinson@example.com",
+      "age": 28,
+      "contactNumber": "1313131313",
+      "profession": "Developer"
+    },
+    {
+      "id": "1019",
+      "firstName": "Andrew",
+      "lastName": "Clark",
+      "email": "andrew.clark@example.com",
+      "age": 40,
+      "contactNumber": "1414141414",
+      "profession": "Manager"
+    },
+    {
+      "id": "1020",
+      "firstName": "Jessica",
+      "lastName": "Rodriguez",
+      "email": "jessica.rodriguez@example.com",
+      "age": 31,
+      "contactNumber": "1515151515",
+      "profession": "Designer"
+    },
+    {
+      "id": "1021",
+      "firstName": "Anthony",
+      "lastName": "Lewis",
+      "email": "anthony.lewis@example.com",
+      "age": 33,
+      "contactNumber": "1616161616",
+      "profession": "Developer"
+    },
+    {
+      "id": "1022",
+      "firstName": "Susan",
+      "lastName": "Lee",
+      "email": "susan.lee@example.com",
+      "age": 26,
+      "contactNumber": "1717171717",
+      "profession": "Designer"
+    },
+    {
+      "id": "1023",
+      "firstName": "Kevin",
+      "lastName": "Walker",
+      "email": "kevin.walker@example.com",
+      "age": 35,
+      "contactNumber": "1818181818",
+      "profession": "Manager"
+    },
+    {
+      "id": "1024",
+      "firstName": "Karen",
+      "lastName": "Hall",
+      "email": "karen.hall@example.com",
+      "age": 29,
+      "contactNumber": "1919191919",
+      "profession": "Developer"
+    },
+    {
+      "id": "1025",
+      "firstName": "Brian",
+      "lastName": "Allen",
+      "email": "brian.allen@example.com",
+      "age": 38,
+      "contactNumber": "2020202020",
+      "profession": "Manager"
+    },
+    {
+      "id": "1026",
+      "firstName": "Nancy",
+      "lastName": "Young",
+      "email": "nancy.young@example.com",
+      "age": 32,
+      "contactNumber": "2121212121",
+      "profession": "Designer"
+    },
+    {
+      "id": "1027",
+      "firstName": "Jason",
+      "lastName": "Hernandez",
+      "email": "jason.hernandez@example.com",
+      "age": 27,
+      "contactNumber": "2222222222",
+      "profession": "Developer"
+    },
+    {
+      "id": "1028",
+      "firstName": "Betty",
+      "lastName": "King",
+      "email": "betty.king@example.com",
+      "age": 36,
+      "contactNumber": "2323232323",
+      "profession": "Manager"
+    },
+    {
+      "id": "1029",
+      "firstName": "Ryan",
+      "lastName": "Wright",
+      "email": "ryan.wright@example.com",
+      "age": 30,
+      "contactNumber": "2424242424",
+      "profession": "Developer"
+    },
+    {
+      "id": "1030",
+      "firstName": "Helen",
+      "lastName": "Lopez",
+      "email": "helen.lopez@example.com",
+      "age": 33,
+      "contactNumber": "2525252525",
+      "profession": "Designer"
+    },
+    {
+      "id": "1031",
+      "firstName": "Eric",
+      "lastName": "Hill",
+      "email": "eric.hill@example.com",
+      "age": 31,
+      "contactNumber": "2626262626",
+      "profession": "Manager"
+    },
+    {
+      "id": "1032",
+      "firstName": "Sandra",
+      "lastName": "Scott",
+      "email": "sandra.scott@example.com",
+      "age": 28,
+      "contactNumber": "2727272727",
+      "profession": "Developer"
+    },
+    {
+      "id": "1033",
+      "firstName": "Justin",
+      "lastName": "Green",
+      "email": "justin.green@example.com",
+      "age": 34,
+      "contactNumber": "2828282828",
+      "profession": "Manager"
+    },
+    {
+      "id": "1034",
+      "firstName": "Donna",
+      "lastName": "Adams",
+      "email": "donna.adams@example.com",
+      "age": 29,
+      "contactNumber": "2929292929",
+      "profession": "Designer"
+    },
+    {
+      "id": "1035",
+      "firstName": "Brandon",
+      "lastName": "Baker",
+      "email": "brandon.baker@example.com",
+      "age": 37,
+      "contactNumber": "3030303030",
+      "profession": "Developer"
+    },
+    {
+      "id": "1036",
+      "firstName": "Michelle",
+      "lastName": "Gonzalez",
+      "email": "michelle.gonzalez@example.com",
+      "age": 35,
+      "contactNumber": "3131313131",
+      "profession": "Designer"
+    },
+    {
+      "id": "1037",
+      "firstName": "Aaron",
+      "lastName": "Nelson",
+      "email": "aaron.nelson@example.com",
+      "age": 32,
+      "contactNumber": "3232323232",
+      "profession": "Manager"
+    },
+    {
+      "id": "1038",
+      "firstName": "Laura",
+      "lastName": "Carter",
+      "email": "laura.carter@example.com",
+      "age": 26,
+      "contactNumber": "3333333333",
+      "profession": "Developer"
+    },
+    {
+      "id": "1039",
+      "firstName": "Adam",
+      "lastName": "Mitchell",
+      "email": "adam.mitchell@example.com",
+      "age": 39,
+      "contactNumber": "3434343434",
+      "profession": "Manager"
+    },
+    {
+      "id": "1040",
+      "firstName": "Rebecca",
+      "lastName": "Perez",
+      "email": "rebecca.perez@example.com",
+      "age": 28,
+      "contactNumber": "3535353535",
+      "profession": "Designer"
+    },
+    {
+      "id": "1041",
+      "firstName": "Patrick",
+      "lastName": "Roberts",
+      "email": "patrick.roberts@example.com",
+      "age": 31,
+      "contactNumber": "3636363636",
+      "profession": "Developer"
+    },
+    {
+      "id": "1042",
+      "firstName": "Stephanie",
+      "lastName": "Turner",
+      "email": "stephanie.turner@example.com",
+      "age": 34,
+      "contactNumber": "3737373737",
+      "profession": "Designer"
+    },
+    {
+      "id": "1043",
+      "firstName": "Scott",
+      "lastName": "Phillips",
+      "email": "scott.phillips@example.com",
+      "age": 37,
+      "contactNumber": "3838383838",
+      "profession": "Manager"
+    },
+    {
+      "id": "1044",
+      "firstName": "Amy",
+      "lastName": "Campbell",
+      "email": "amy.campbell@example.com",
+      "age": 29,
+      "contactNumber": "3939393939",
+      "profession": "Developer"
+    },
+    {
+      "id": "1045",
+      "firstName": "Mark",
+      "lastName": "Parker",
+      "email": "mark.parker@example.com",
+      "age": 36,
+      "contactNumber": "4040404040",
+      "profession": "Manager"
+    },
+    {
+      "id": "1046",
+      "firstName": "Kimberly",
+      "lastName": "Evans",
+      "email": "kimberly.evans@example.com",
+      "age": 33,
+      "contactNumber": "4141414141",
+      "profession": "Designer"
+    },
+    {
+      "id": "1047",
+      "firstName": "Steven",
+      "lastName": "Edwards",
+      "email": "steven.edwards@example.com",
+      "age": 38,
+      "contactNumber": "4242424242",
+      "profession": "Developer"
+    },
+    {
+      "id": "1048",
+      "firstName": "Carol",
+      "lastName": "Collins",
+      "email": "carol.collins@example.com",
+      "age": 30,
+      "contactNumber": "4343434343",
+      "profession": "Designer"
+    },
+    {
+      "id": "1049",
+      "firstName": "Benjamin",
+      "lastName": "Stewart",
+      "email": "benjamin.stewart@example.com",
+      "age": 32,
+      "contactNumber": "4444444444",
+      "profession": "Manager"
+    },
+    {
+      "id": "1050",
+      "firstName": "Kiran",
+      "lastName": "Dhillon",
+      "email": "kiranDhillon04@gmail.com",
+      "age": 25,
+      "contactNumber": "65808654654",
+      "profession": "Developer",
+      "hobbies": "",
+      "additionalContact": ""
+    },
+    {
+      "id": 1051,
+      "firstName": "kiran",
+      "lastName": "dhillon",
+      "email": "kiran04@gmail.com",
+      "age": 44,
+      "contactNumber": "4634563452",
+      "profession": "Developer",
+      "hobbies": "",
+      "additionalContact": ""
+    }
+  ],
+  "medical": [
+    {
+      "id": "1001",
+      "policyName": "HealthPlus",
+      "salary": 450000,
+      "claimedAmount": 50000,
+      "numberOfDependents": 2
+    },
+    {
+      "id": "1002",
+      "policyName": "MediCare",
+      "salary": 600000,
+      "claimedAmount": 120000,
+      "numberOfDependents": 1
+    },
+    {
+      "id": "1003",
+      "policyName": "WellLife",
+      "salary": 700000,
+      "claimedAmount": 200000,
+      "numberOfDependents": 4
+    },
+    {
+      "id": "1004",
+      "policyName": "CareShield",
+      "salary": 500000,
+      "claimedAmount": 75000,
+      "numberOfDependents": 3
+    },
+    {
+      "id": "1005",
+      "policyName": "SafeHealth",
+      "salary": 550000,
+      "claimedAmount": 50000,
+      "numberOfDependents": 2
+    },
+    {
+      "id": "1006",
+      "policyName": "LifeSecure",
+      "salary": 400000,
+      "claimedAmount": 100000,
+      "numberOfDependents": 1
+    },
+    {
+      "id": "1007",
+      "policyName": "HealthGuard",
+      "salary": 800000,
+      "claimedAmount": 300000,
+      "numberOfDependents": 5
+    },
+    {
+      "id": "1008",
+      "policyName": "MediProtect",
+      "salary": 650000,
+      "claimedAmount": 150000,
+      "numberOfDependents": 2
+    },
+    {
+      "id": "1009",
+      "policyName": "VitalCare",
+      "salary": 480000,
+      "claimedAmount": 40000,
+      "numberOfDependents": 3
+    },
+    {
+      "id": "1010",
+      "policyName": "PrimeHealth",
+      "salary": 750000,
+      "claimedAmount": 250000,
+      "numberOfDependents": 4
+    },
+    {
+      "id": "1011",
+      "policyName": "TotalCare",
+      "salary": 500000,
+      "claimedAmount": 60000,
+      "numberOfDependents": 2
+    },
+    {
+      "id": "1012",
+      "policyName": "LifeCare",
+      "salary": 550000,
+      "claimedAmount": 120000,
+      "numberOfDependents": 3
+    },
+    {
+      "id": "1013",
+      "policyName": "HealthFirst",
+      "salary": 450000,
+      "claimedAmount": 50000,
+      "numberOfDependents": 1
+    },
+    {
+      "id": "1014",
+      "policyName": "CarePlus",
+      "salary": 700000,
+      "claimedAmount": 180000,
+      "numberOfDependents": 4
+    },
+    {
+      "id": "1015",
+      "policyName": "WellShield",
+      "salary": 600000,
+      "claimedAmount": 100000,
+      "numberOfDependents": 2
+    }
+  ]
+}
